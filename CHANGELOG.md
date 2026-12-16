@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Node.js is updated to [22.24.0](https://github.com/nodejs/node/releases/tag/v22.24.0) and
+  [24.24.0](https://github.com/nodejs/node/releases/tag/v24.24.0), which fix several vulnerabilities, four of them high
+  severity (CVE-2026-143941, CVE-2026-143942, CVE-2026-143943 and CVE-2026-143948). When this version was released,
+  Alpine had not yet packaged the matching Node.js 26 release (26.15.0), so the Node.js 26 image stays on 26.13.1.
 - Base image updated to `bfren/alpine-s6` [7.1.1](https://github.com/bfren/docker-alpine-s6/blob/v7.1.1/CHANGELOG.md),
   which fixes a use-after-free in BusyBox `awk` (CVE-2026-38753). Each Node.js version stays on the same Alpine
   version.
