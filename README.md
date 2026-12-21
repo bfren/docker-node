@@ -59,7 +59,7 @@ There is no `latest` tag - always choose a Node.js version.
 
 | Node.js | Release | Alpine | Security support ends |
 | ------- | ------- | ------ | --------------------- |
-| 26      | 26.13.1 | 3.24   | 2029-04-30 (LTS)      |
+| 26      | 26.15.1 | 3.25   | 2029-04-30 (LTS)      |
 | 24      | 24.24.0 | 3.24   | 2028-04-30 (LTS)      |
 | 23      | 23.11.1 | 3.22   | ended 2025-06-01      |
 | 22      | 22.24.0 | 3.22   | 2027-04-30 (LTS)      |

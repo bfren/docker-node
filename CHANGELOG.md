@@ -9,10 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The Node.js 26 image moves from Alpine 3.24 to 3.25, which updates `npm` from 11.12.1 to 12.2.3 - a new major version
+  with breaking changes. For example, `npm install` and `npm ci` no longer run dependencies' install scripts unless your
+  `package.json` allows them, so packages that compile or download something when installed may need approving with
+  `npm install-scripts approve`. Read the [npm 12 release notes](https://github.com/npm/cli/releases/tag/v12.0.0) before
+  updating. The other Node.js images keep the same Alpine, Node.js and `npm` versions.
 - Base image updated to `bfren/alpine-s6` [7.1.2](https://github.com/bfren/docker-alpine-s6/blob/v7.1.2/CHANGELOG.md),
-  which moves to Nushell 0.118.0. Your own Nushell scripts may need changes - see that changelog. The Node.js versions
-  are unchanged: Alpine has still not packaged Node.js 26.15.0, so the Node.js 26 image stays on 26.13.1, without the
-  security fixes described under 6.0.6.
+  which moves to Nushell 0.118.0. Your own Nushell scripts may need changes - see that changelog.
+
+### Security
+
+- Node.js 26 is updated to [26.15.1](https://github.com/nodejs/node/releases/tag/v26.15.1) (was 26.13.1). This includes
+  the security fixes in [26.15.0](https://github.com/nodejs/node/releases/tag/v26.15.0), four of them high severity
+  (CVE-2026-143941, CVE-2026-143942, CVE-2026-143943 and CVE-2026-143948), which 6.0.6 could not include.
 
 ## [6.0.6] - 2026-12-16
 
