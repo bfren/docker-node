@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.0.7] - 2026-12-21
+
+### Changed
+
+- Base image updated to `bfren/alpine-s6` [7.1.2](https://github.com/bfren/docker-alpine-s6/blob/v7.1.2/CHANGELOG.md),
+  which moves to Nushell 0.118.0. Your own Nushell scripts may need changes - see that changelog. The Node.js versions
+  are unchanged: Alpine has still not packaged Node.js 26.15.0, so the Node.js 26 image stays on 26.13.1, without the
+  security fixes described under 6.0.6.
+
 ## [6.0.6] - 2026-12-16
 
 ### Security
@@ -84,6 +93,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The Node.js 24 image builds again - it now installs Alpine's `nodejs` package `24.22.1-r1`, which replaced
   `24.22.1-r0`.
 
+[6.0.7]: https://github.com/bfren/docker-node/compare/v6.0.6...v6.0.7
 [6.0.6]: https://github.com/bfren/docker-node/compare/v6.0.5...v6.0.6
 [6.0.5]: https://github.com/bfren/docker-node/compare/v6.0.4...v6.0.5
 [6.0.4]: https://github.com/bfren/docker-node/compare/v6.0.3...v6.0.4
